@@ -1,85 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#09090f">
-  <title>MusicHub — Music Downloader</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08080d"><title>MusicHub — Live YouTube Search</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-orb orb1"></div>
-  <div class="bg-orb orb2"></div>
-
-  <header class="topbar">
-    <div class="brand">
-      <div class="logo">♪</div>
-      <div>
-        <h1>MusicHub</h1>
-        <span>Powered by Reynald Tan</span>
-      </div>
-    </div>
-    <button class="history-btn" id="historyBtn">☰ <span>History</span></button>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="badge">✦ FAST • SIMPLE • MODERN</div>
-      <h2>Find your <span>favorite music.</span></h2>
-      <p>Search YouTube videos and prepare authorized audio for download.</p>
-
-      <div class="search-box">
-        <span class="search-icon">⌕</span>
-        <input id="searchInput" type="text" placeholder="Search music or paste a YouTube URL..." autocomplete="off">
-        <button id="searchBtn">Search</button>
-      </div>
-
-      <div class="chips">
-        <button data-query="lofi hip hop">Lofi</button>
-        <button data-query="pop music">Pop</button>
-        <button data-query="relaxing music">Relaxing</button>
-        <button data-query="instrumental">Instrumental</button>
-      </div>
-    </section>
-
-    <section class="content">
-      <div class="section-head">
-        <div>
-          <h3 id="resultsTitle">Search Results</h3>
-          <p id="status">Enter a search above to begin.</p>
-        </div>
-      </div>
-      <div id="results" class="results"></div>
-    </section>
-
-    <section class="info-card">
-      <div class="info-icon">✓</div>
-      <div>
-        <strong>Download responsibly</strong>
-        <p>Only download audio you own, have permission to use, or that is explicitly licensed for downloading.</p>
-      </div>
-    </section>
-  </main>
-
-  <div class="modal hidden" id="downloadModal">
-    <div class="modal-card">
-      <button class="close" id="closeModal">×</button>
-      <div class="modal-art" id="modalArt">♪</div>
-      <h3 id="modalTitle">Download Audio</h3>
-      <p id="modalChannel">Authorized content only</p>
-      <label>Audio quality</label>
-      <div class="quality-grid">
-        <button class="quality active" data-quality="128">128 kbps</button>
-        <button class="quality" data-quality="192">192 kbps</button>
-        <button class="quality" data-quality="320">320 kbps</button>
-      </div>
-      <button class="download-main" id="confirmDownload">Download MP3</button>
-      <small>This demo prepares the UI. Connect your authorized backend/API to perform the actual conversion.</small>
-    </div>
-  </div>
-
-  <div class="toast" id="toast"></div>
-  <footer>MusicHub © 2026 • Powered by Reynald Tan</footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="orb orb1"></div><div class="orb orb2"></div>
+<header><div class="brand"><div class="logo">♪</div><div><b>MusicHub</b><small>Powered by Reynald Tan</small></div></div>
+<a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube ↗</a></header>
+<main>
+<section class="hero"><span class="badge">● LIVE YOUTUBE SEARCH</span>
+<h1>Find your <em>favorite music.</em></h1><p>Search YouTube directly from MusicHub.</p>
+<form id="searchForm" class="search"><span>⌕</span><input id="query" placeholder="Search a song, artist, or video..." autocomplete="off"><button>Search</button></form>
+<div class="chips"><button data-q="lofi music">Lofi</button><button data-q="pop music">Pop</button><button data-q="instrumental music">Instrumental</button><button data-q="relaxing music">Relaxing</button></div>
+</section>
+<section class="results-wrap"><div class="head"><h2>Results</h2><p id="status">Search for something to get started.</p></div><div id="results"></div></section>
+<section class="notice"><strong>✓ Authorized downloads only</strong><p>MusicHub uses the official YouTube Data API for search. Download actions should only handle content you own or have permission to download.</p></section>
+</main>
+<div id="toast"></div><footer>MusicHub © 2026 • Powered by Reynald Tan</footer>
+<script src="script.js"></script>
+</body></html>
