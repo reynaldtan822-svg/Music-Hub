@@ -1,16 +1,11 @@
-# MusicHub Phase 2
+# MusicHub GitHub Pages Phase 3
 
-Live YouTube search using the official YouTube Data API v3.
+1. Create a GitHub repository, for example `MusicHub`.
+2. Upload these files to the repository root.
+3. Open **Settings → Pages**.
+4. Select **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
+5. Edit `script.js` and replace `PASTE_YOUR_RESTRICTED_YOUTUBE_API_KEY_HERE` with your API key.
+6. Restrict the key to **YouTube Data API v3** and use referrer/domain restrictions where appropriate.
+7. Open the GitHub Pages URL on Android and choose **Add to Home screen**.
 
-## Run
-1. Install Node.js 18+.
-2. Open a terminal in `backend`.
-3. Run `npm install`.
-4. Copy `.env.example` to `.env`.
-5. Put your own API key in `.env`.
-6. Run `npm start`.
-7. Open `http://localhost:3000`.
-
-Keep `.env` private. Restrict the API key to YouTube Data API v3 in Google Cloud.
-
-This build intentionally does not include a YouTube-to-MP3 ripping endpoint. Search results link back to YouTube. Download features should only handle content you own or are authorized to download.
+IMPORTANT: Because GitHub Pages has no private server, the API key is necessarily visible to the browser. Use a tightly restricted key. This build provides YouTube search and links to YouTube; it does not implement YouTube-to-MP3 ripping.
