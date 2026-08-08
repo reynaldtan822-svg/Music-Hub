@@ -3,7 +3,7 @@ import dotenv from 'dotenv';
 import path from 'path';
 import {fileURLToPath} from 'url';
 dotenv.config();
-const app=express(),PORT=process.env.PORT||3000,KEY=process.env.YOUTUBE_API_KEY;
+const app=express(),PORT=process.env.PORT||3000,KEY=process.env.AIzaSyCL24kjOEM35bBHTk-H-6R7uRV4iFvHd18;
 const dir=path.dirname(fileURLToPath(import.meta.url));
 app.use(express.static(path.join(dir,'../frontend')));
 app.get('/api/search',async(req,res)=>{
