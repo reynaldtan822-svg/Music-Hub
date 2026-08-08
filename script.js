@@ -1,4 +1,4 @@
-const API_KEY = "AIzaSyCL24kjOEM35bBHTk-H-6R7uRV4iFvHd18";
+const API_KEY = "AIzaSyBZhY77q21Igj9hlf8KSneRFKhJI4JGhs0";
 
 const $ = s => document.querySelector(s);
 
