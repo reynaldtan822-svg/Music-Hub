@@ -1,4 +1,4 @@
-const API_KEY="PASTE_YOUR_YOUTUBE_API_KEY_HERE";
+const API_KEY="AIzaSyCL24kjOEM35bBHTk-H-6R7uRV4iFvHd18";
 const $=s=>document.querySelector(s);
 const form=$("#searchForm"),input=$("#query"),btn=$("#searchBtn"),list=$("#list"),status=$("#status"),errorBox=$("#errorBox");
 function esc(x){return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]))}
